@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - CES Cinema</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/auth.js" defer></script>
+    <script src="/profile.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+    <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="/index.html" aria-label="CES Cinema home">
+            <span class="brand-mark">CES</span>
+            <span>CES Cinema</span>
+        </a>
+        <div class="nav-links">
+            <a class="nav-link" href="/index.html">Movies</a>
+            <a class="nav-link" href="/order-confirmation.html">Orders</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page profile-page">
+    <section class="page-header" style="grid-template-columns:1fr">
+        <div>
+            <p class="eyebrow">Account</p>
+            <h1>My Profile</h1>
+        </div>
+    </section>
+
+    <div id="profileRoot">
+        <div class="loading-state">Loading profile…</div>
+    </div>
+</main>
+</body>
+</html>

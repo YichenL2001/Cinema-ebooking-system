@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - CES Cinema</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/auth.js" defer></script>
+    <script src="/register.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+    <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="/index.html" aria-label="CES Cinema home">
+            <span class="brand-mark">CES</span>
+            <span>CES Cinema</span>
+        </a>
+        <div class="nav-links">
+            <a class="nav-link" href="/index.html">Movies</a>
+        </div>
+    </nav>
+</header>
+
+<main class="page auth-page">
+    <div class="auth-card">
+        <h1 class="auth-title">Create Account</h1>
+        <p class="auth-subtitle">Book movies with your CES Cinema account.</p>
+
+        <form id="registerForm" class="form-stack" novalidate>
+
+            <div class="form-row">
+                <div>
+                    <label class="field-label" for="firstName">First name <span class="req" aria-hidden="true">*</span></label>
+                    <input class="text-input" id="firstName" type="text" autocomplete="given-name" required>
+                    <p class="field-error" id="firstNameError"></p>
+                </div>
+                <div>
+                    <label class="field-label" for="lastName">Last name <span class="req" aria-hidden="true">*</span></label>
+                    <input class="text-input" id="lastName" type="text" autocomplete="family-name" required>
+                    <p class="field-error" id="lastNameError"></p>
+                </div>
+            </div>
+
+            <div>
+                <label class="field-label" for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input class="text-input" id="email" type="email" autocomplete="email" required>
+                <p class="field-error" id="emailError"></p>
+            </div>
+
+            <div>
+                <label class="field-label" for="password">Password <span class="req" aria-hidden="true">*</span></label>
+                <input class="text-input" id="password" type="password" autocomplete="new-password" required>
+                <p class="field-error" id="passwordError"></p>
+            </div>
+
+            <div>
+                <label class="field-label" for="confirmPassword">Confirm password <span class="req" aria-hidden="true">*</span></label>
+                <input class="text-input" id="confirmPassword" type="password" autocomplete="new-password" required>
+                <p class="field-error" id="confirmPasswordError"></p>
+            </div>
+
+            <div>
+                <label class="field-label" for="phone">Phone number</label>
+                <input class="text-input" id="phone" type="tel" autocomplete="tel" placeholder="555-555-5555">
+            </div>
+
+            <fieldset class="form-fieldset">
+                <legend class="field-label">Billing address <span class="field-label-optional">(optional — can be added later in your profile)</span></legend>
+                <div class="form-stack" style="margin-top:14px">
+                    <div>
+                        <label class="field-label" for="streetLine1">Street address</label>
+                        <input class="text-input" id="streetLine1" type="text" autocomplete="address-line1">
+                    </div>
+                    <div>
+                        <label class="field-label" for="streetLine2">Apt, suite, etc.</label>
+                        <input class="text-input" id="streetLine2" type="text" autocomplete="address-line2">
+                    </div>
+                    <div class="form-row">
+                        <div>
+                            <label class="field-label" for="city">City</label>
+                            <input class="text-input" id="city" type="text" autocomplete="address-level2">
+                        </div>
+                        <div>
+                            <label class="field-label" for="state">State</label>
+                            <input class="text-input" id="state" type="text" autocomplete="address-level1" maxlength="50">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div>
+                            <label class="field-label" for="postalCode">ZIP / Postal code</label>
+                            <input class="text-input" id="postalCode" type="text" autocomplete="postal-code" maxlength="20">
+                        </div>
+                        <div>
+                            <label class="field-label" for="country">Country</label>
+                            <input class="text-input" id="country" type="text" autocomplete="country-name" value="US">
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+                <legend class="field-label">Payment card <span class="field-label-optional">(optional — can be added later in your profile)</span></legend>
+                <div class="form-stack" style="margin-top:14px">
+                    <div>
+                        <label class="field-label" for="cardholderName">Cardholder name</label>
+                        <input class="text-input" id="cardholderName" type="text" autocomplete="cc-name">
+                    </div>
+                    <div>
+                        <label class="field-label" for="cardNumber">Card number</label>
+                        <input class="text-input" id="cardNumber" type="text" autocomplete="cc-number" maxlength="19" placeholder="1234 5678 9012 3456">
+                    </div>
+                    <div class="form-row">
+                        <div>
+                            <label class="field-label" for="expirationMonth">Exp. month (1–12)</label>
+                            <input class="text-input" id="expirationMonth" type="number" min="1" max="12" placeholder="MM">
+                        </div>
+                        <div>
+                            <label class="field-label" for="expirationYear">Exp. year</label>
+                            <input class="text-input" id="expirationYear" type="number" min="2000" placeholder="YYYY">
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+
+            <label class="checkbox-row">
+                <input id="promotionsOptIn" type="checkbox">
+                <span class="checkbox-label">Send me promotions and special offers</span>
+            </label>
+
+            <div id="formBanner" class="form-banner" role="alert"></div>
+
+            <button class="button full-width" type="submit" id="submitBtn">Create Account</button>
+
+            <p class="auth-alt">Already have an account? <a class="text-link" href="/login.html">Sign in</a></p>
+        </form>
+    </div>
+</main>
+</body>
+</html>
